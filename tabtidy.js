@@ -47,7 +47,7 @@
 
     <button id="tt-reset">Reset Page</button>
 
-    <small>Made by a student 💻</small>
+    <small>Made by GAURAV 💻</small>
   `;
 
   // Add the panel design
