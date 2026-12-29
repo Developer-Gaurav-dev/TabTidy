@@ -5,6 +5,10 @@
 
 TabTidy is a simple JavaScript bookmarklet that lets you customize webpages directly from your browser. No extensions, no installations, just a bookmark!
 
+
+![Uploading image.png…]()
+
+
 ## 🚀 Features
 
 - **Focus Mode:** Hide distracting elements like headers, navigation bars and sidebars.
